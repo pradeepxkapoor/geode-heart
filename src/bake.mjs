@@ -1,0 +1,2 @@
+// node bake.mjs: writes geo.bin so the page loads fast (the page can also build it itself)
+import fs from 'node:fs'; import { build } from './geo.js'; const g = build(); const h = new Uint32Array(8); h.set([g.n, g.ns, ...g.counts]); fs.writeFileSync(new URL('./geo.bin', import.meta.url), Buffer.concat([h, g.plates, g.data].map((a) => Buffer.from(a.buffer, a.byteOffset, a.byteLength)))); console.log(g.n, g.counts);

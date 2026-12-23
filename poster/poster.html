@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Geode Heart: poster</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=JetBrains+Mono:wght@400;600&display=block">
+<style>
+:root { --bg: #ffd9d4; --ink: #38093f; --a: #b80f5f; --b: #0b6d8c; --code: #ffeae6; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1080px; height: 2160px; overflow: hidden; background: var(--bg); color: var(--ink); font: 400 21px/1.38 'Bricolage Grotesque', sans-serif; display: flex; flex-direction: column; }
+.hero { flex: 1; min-height: 0; background: url(frames/hero.jpg) 50% 39% / cover; }
+main { padding: 30px 56px 34px; display: flex; flex-direction: column; gap: 27px; }
+h1 { font-size: 112px; line-height: .9; font-weight: 720; font-stretch: 82%; letter-spacing: -.012em; }
+.line { font-size: 30px; line-height: 1.2; margin-top: 14px; color: var(--a); font-weight: 500; }
+.cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
+h2 { font-size: 27px; line-height: 1; font-weight: 700; margin-bottom: 12px; }
+p + p { margin-top: 10px; }
+dt { font-weight: 700; color: var(--a); } dd { margin: 0 0 9px; line-height: 1.32; }
+.pal { display: flex; height: 20px; } .pal span { flex: 1; }
+.strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.strip img { width: 100%; aspect-ratio: 9/13; object-fit: cover; display: block; }
+.strip div { font-size: 17.5px; line-height: 1.2; margin-top: 9px; } .strip span { color: var(--a); font-weight: 600; display: block; font-variant-numeric: tabular-nums; }
+.code { background: var(--code); padding: 20px 28px 22px; }
+.code header { display: flex; justify-content: space-between; gap: 24px; font-size: 20px; margin-bottom: 10px; } .code header span { color: var(--b); font: 600 17px/1.6 'JetBrains Mono', monospace; white-space: nowrap; }
+pre { font: 400 18.5px/1.5 'JetBrains Mono', monospace; font-variant-ligatures: none; } pre b { color: var(--a); font-weight: 600; } pre i { color: var(--b); font-style: normal; }
+footer { display: flex; justify-content: space-between; font-size: 19px; line-height: 1; white-space: nowrap; }
+</style>
+<div class="hero"></div>
+<div class="pal"><span style="background:#c84085"></span><span style="background:#b12026"></span><span style="background:#e37829"></span><span style="background:#4a8fc8"></span><span style="background:#583191"></span><span style="background:#e49793"></span></div>
+<main>
+  <div><h1>Geode Heart</h1><div class="line">A crystal heart beats over a salt desert, 77,719 crystals in all.</div></div>
+  <div class="cols">
+    <section><h2>Prompt</h2><p>A heart of living crystal floats over a pink salt desert and beats. Mineral behaves like flesh: crystals grow, bristle, shear, shatter and heal in waves.</p>
+    <p>The tiny unit is a modelled, faceted crystal: long quartz, cubic pyrite, blades and needle sprays, with refraction, dispersion, glowing cores and crisp sparkle. The material is hard but the movement is organic, led by a true lub-dub whose shock travels through body, dust and ground.</p>
+    <p>New species sweep over the old. The shell unlocks into plates around a molten gold core. It shatters; the shards hang, turn as one, flash the sun at us, and stream back into a mineral flower. Then a rain of light.</p></section>
+    <section><h2>Style</h2><dl>
+      <dt>Body</dt><dd>One hero built from tiny modelled things, endless up close.</dd>
+      <dt>Colour</dt><dd>Magenta, cyan, molten gold. A cold act, a molten act, a prismatic act.</dd>
+      <dt>World</dt><dd>Cracked rose salt flat, a low hard sun, giant spires in the haze.</dd>
+      <dt>Motion</dt><dd>Never stop, never rush. Every event overlaps the next.</dd>
+      <dt>Light</dt><dd>Strong key, real shadows, coloured rim, deep darks.</dd></dl></section>
+  </div>
+  <div class="strip"><figure><img src="frames/2.6.jpg" alt=""><div><span>0:02</span>The heart beats</div></figure><figure><img src="frames/6.0.jpg" alt=""><div><span>0:06</span>Needles sweep in</div></figure><figure><img src="frames/13.1.jpg" alt=""><div><span>0:13</span>The shell unlocks</div></figure><figure><img src="frames/17.0.jpg" alt=""><div><span>0:17</span>Molten</div></figure><figure><img src="frames/21.4.jpg" alt=""><div><span>0:21</span>The shatter</div></figure><figure><img src="frames/37.3.jpg" alt=""><div><span>0:37</span>Rain of light</div></figure></div>
+  <div class="code"><header><div>The heartbeat, as data. The picture and the score both read it.</div><span>src/cues.js</span></header><pre><i>// every heartbeat: [lub time, strength, dub delay]</i>
+<b>export</b> <b>const</b> BEATS = [
+  [C.first, 1.0, .30], [2.55, .85, .29], [C.frontB, 1.1, .29],
+  [5.55, .7, .28], [7.1, .8, .28], [C.crack, 1.25, .27],
+  [C.unlock, 1.0, .26], [11.75, .9, .25], [13.1, 1.15, .25],
+  <i>// ...</i></pre></div>
+  <footer><div>38.5 seconds, 1080 × 1920, 60 fps. All WebGPU code, no models or samples.</div><div>pradeepxkapoor/geode-heart</div></footer>
+</main></html>
