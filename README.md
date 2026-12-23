@@ -31,3 +31,7 @@ The full film took about 41 minutes on a Radeon RX 9070 XT.
 ## Credit
 
 The living-surface look was inspired by [a three.js piece credited to Ash Warren](https://x.com/threejs/status/2134583681700462703). The scene, story, code and sound here are original.
+
+## License
+
+[MIT](LICENSE)

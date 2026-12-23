@@ -2,6 +2,7 @@
   "name": "geode-heart",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "A crystal heart beats over a salt desert, 77,719 crystals in all.",
   "scripts": {
